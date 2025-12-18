@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+/* === Viral Gee theme colors === */
+@theme {
+  --color-bg: #f9fafb;
+  --color-ink: #10100e;
+  --color-muted: #6b7280;
+
+  --font-outfit: var(--font-outfit);
+  --font-sans: var(--font-outfit), ui-sans-serif, system-ui;
+}
+
+/* Base layer */
+@layer base {
+  html,
+  body {
+    height: 100%;
+  }
+
+  body {
+    @apply bg-bg text-ink antialiased font-outfit;
+  }
+}
+
+/* Component / utility helpers */
+@layer components {
+  .container-page {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6;
+  }
+
+  .section {
+    @apply py-16 sm:py-20;
+  }
+
+  .muted {
+    @apply text-muted;
+  }
+
+  .hero-glow {
+    background:
+      radial-gradient(
+        800px circle at 70% 30%,
+        rgba(60, 127, 221, 0.22),
+        transparent 60%
+      ),
+      radial-gradient(
+        700px circle at 30% 70%,
+        rgba(16, 16, 14, 0.08),
+        transparent 55%
+      );
+  }
+}
